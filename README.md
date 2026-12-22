@@ -4,7 +4,7 @@ MSc **Computational Mechanics** student at **TU Munich**, working where **machin
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek%20Tripathi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-tripathi-86867515a/)
 
-**Now:** master thesis on **agentic, physics-checked CAD defeaturing**: one agent simplifies a CAD part for simulation, a second one checks every change with 3D finite elements.
+**Now:** master thesis on **agentic, physics-checked CAD defeaturing**: | Segmenting 3D point clouds into CAD surface types and rebuilding solids, deployed in C++ / ONNX | DGCNN **0.827 mIoU** on 2,000 test parts (4 networks benchmarked); 90.6 % valid CAD solids; INT8 C++ model ≈ 1 MiB, 50 ms per cloud on CPU |
 
 ---
 
